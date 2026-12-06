@@ -33,7 +33,7 @@ Opcjonalny favicon przygotuj z oryginału bez kadrowania i rozciągania: dopasuj
 
 ## Linki
 
-Adresy AKTUALNOŚCI i GOODREADS zmienisz w atrybutach `href` w `index.html`. Prowadzą obecnie bezpośrednio do bloga i profilu autorskiego wskazanych w wymaganiach. Otwierają się w tej samej karcie.
+Adresy linków KSIĄŻKI, AKTUALNOŚCI i BEZKRES zmienisz w atrybutach `href` w `index.html`. Wszystkie otwierają się w tej samej karcie.
 
 Aby dodać Patronite, wstaw do listy `author__links` kolejny element, podając prawdziwy adres profilu:
 
@@ -71,7 +71,7 @@ To zwykłe repozytorium projektowe. Względne ścieżki `assets/...` działają 
 5. Opcjonalnie dla `www` dodaj CNAME wskazujący na `cerralke.github.io` — **bez** `/landing-page`. Zrób to wyłącznie po sprawdzeniu istniejącego rekordu `www`. Nie zmieniaj `blog`.
 6. Zalecane: zweryfikuj własność domeny w ustawieniach GitHub Pages konta. Dodaj dokładnie wygenerowany przez GitHub rekord TXT `_github-pages-challenge-…`; nie wymyślaj jego wartości. Pozostaw go po weryfikacji. Unikaj wildcardów DNS.
 7. Poczekaj na propagację DNS (może potrwać do 24 godzin). W **Settings → Pages** sprawdź **DNS check** i po wystawieniu certyfikatu zaznacz **Enforce HTTPS**. Jeśli certyfikat nie powstaje, sprawdź kolidujące rekordy i ewentualne CAA; GitHub korzysta z Let's Encrypt. Nie usuwaj CAA w ciemno.
-8. Sprawdź `https://mariadunkel.art/`, oba linki oraz osobno `https://blog.mariadunkel.art`. Blog musi nadal działać na Bloggerze.
+8. Sprawdź `https://mariadunkel.art/` i wszystkie linki w nawigacji. Blog musi nadal działać na Bloggerze.
 
 Przed zmianami sprawdź aktualną dokumentację usług:
 
