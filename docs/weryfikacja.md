@@ -21,3 +21,9 @@ Pobrano `MD-logo.jpg` ze zdalnego commitu `859f473826f363f4cb08ab1671c722029b449
 Zaktualizowano ścieżkę obrazu w HTML oraz metadane Open Graph. Żądanie `MD-logo.jpg` zwraca HTTP 200; we wszystkich sześciu widokach `naturalWidth > 0`. Ponowione kontrole nie wykazały błędnych odpowiedzi HTTP dla zasobów strony ani błędów wykonania JavaScriptu. Obejrzano zrzuty ekranu komputera i telefonu: logo jest widoczne, zachowuje proporcje, a jego czarne tło integruje się z tłem strony. Poprzedni błąd 404 został usunięty. Opcjonalny favicon pominięto ze względu na szczegółowy, pionowy charakter obrazu.
 
 Nie wykonano publikacji, zmian DNS, testów certyfikatu HTTPS ani dostępności zewnętrznych serwisów bloga i Goodreads. Zweryfikowano ich adresy w kodzie, nie działanie usług zewnętrznych. Automatyczne kontrole nie stanowią pełnego audytu WCAG 2.2 AA.
+
+## Favicon — 9 grudnia 2026
+
+Dodano pomniejszone wersje `MD-logo.jpg`, zachowując cały obraz i jego proporcje na kwadratowym czarnym tle. Sprawdzono odnośniki w HTML oraz poprawność plików: ICO (16, 32, 48 px), PNG (32 i 192 px) i ikona Apple (180 px). Obejrzano PNG 192 px. Oryginalny plik logo pozostaje bez zmian.
+
+Chromium poprawnie odczytał wszystkie cztery ikony z lokalnego serwera HTTP; nie wystąpiły odpowiedzi HTTP 400 ani wyższe. Bezpośredni odczyt domeny produkcyjnej był zablokowany przez politykę dostępu do sieci środowiska.

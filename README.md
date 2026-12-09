@@ -29,7 +29,7 @@ Otwórz stronę serwowaną przez ten proces w lokalnej przeglądarce. Zatrzymani
 
 Podmień `MD-logo.jpg`, zachowując nazwę, albo zmień `src` obrazu w `index.html`. Nie zmieniaj proporcji ani zawartości oryginału. Ustaw `width` i `height` zgodnie z rzeczywistymi wymiarami; obecny plik ma 940 × 1136 px. Przy zmianie nazwy lub wymiarów zaktualizuj również metadane `og:image`, `og:image:width` i `og:image:height`. CSS skaluje proporcjonalnie; `mix-blend-mode: lighten` integruje czerń obrazu z tłem bez edycji pliku. Po podmianie sprawdź efekt na ekranie telefonu i komputera.
 
-Opcjonalny favicon przygotuj z oryginału bez kadrowania i rozciągania: dopasuj cały obraz do kwadratowego płótna z czarnym marginesem. Zapisz lokalny PNG i dodaj w `head` np. `<link rel="icon" type="image/png" href="assets/images/favicon.png">`. Przy małych rozmiarach sprawdź czytelność — można zrezygnować z faviconu. Obecnie favicon pominięto; logo jest szczegółowym, pionowym obrazem. Metadane Open Graph korzystają z oryginalnego logo.
+Favicon korzysta z pomniejszonego oryginalnego logo bez kadrowania i rozciągania, dopasowanego do kwadratu z czarnym marginesem. Plik `favicon.ico` zawiera rozmiary 16, 32 i 48 px; w `assets/images/` znajdują się PNG 32 i 192 px oraz `apple-touch-icon.png` 180 px. Odnośniki są w `head` pliku `index.html`. Po zmianie logo odtwórz również te pliki. Metadane Open Graph korzystają z oryginalnego logo.
 
 ## Linki
 
