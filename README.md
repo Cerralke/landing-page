@@ -1,6 +1,6 @@
 # Maria Dunkel
 
-Minimalistyczna, statyczna wizytówka literacka dla domeny **mariadunkel.art**. HTML i CSS, systemowe fonty, bez JavaScriptu, bibliotek, trackerów i procesu budowania.
+Minimalistyczna, statyczna wizytówka literacka dla domeny **mariadunkel.art**. HTML i CSS, systemowe fonty, bez bibliotek i procesu budowania. Niewielki skrypt JavaScript obsługuje opcjonalny modal newslettera. Osadzony formularz Substacka jest ładowany dopiero po otwarciu modalu.
 
 Oryginalne logo `MD-logo.jpg` zostało pobrane z gałęzi `main` i podłączone bez zmiany zawartości ani proporcji. Publikacja i zmiany DNS nie zostały wykonane.
 
@@ -9,6 +9,7 @@ Oryginalne logo `MD-logo.jpg` zostało pobrane z gałęzi `main` i podłączone 
 ```text
 index.html                  treść, linki i metadane
 assets/css/style.css        wygląd i responsywność
+assets/js/newsletter.js     modal newslettera i częstotliwość wyświetlania
 MD-logo.jpg                 oryginalne logo autorskie
 CNAME                       domena docelowa
 .nojekyll                   wyłączenie Jekylla
@@ -80,3 +81,7 @@ Przed zmianami sprawdź aktualną dokumentację usług:
 - [WordPress.com: rekordy DNS](https://wordpress.com/support/domains/custom-dns/)
 
 Żadne zmiany DNS ani publikacja nie są wykonywane przez ten projekt automatycznie.
+
+## Newsletter
+
+Modal wyświetla się po 5 sekundach, najwyżej raz na 30 dni w danej przeglądarce (localStorage). Link w stopce otwiera go niezależnie od limitu. Bez JavaScriptu link prowadzi bezpośrednio do Substacka. Formularz jest osadzony z mariadunkel.substack.com/embed; jego wygląd i potwierdzanie zapisu zależą od Substacka. Blogger pozostaje niezależny. Nie ma możliwości wiarygodnego rozpoznania zapisu w obcej ramce. Przy zablokowanym localStorage automatyczne otwieranie jest wyłączone.
