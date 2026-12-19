@@ -27,3 +27,10 @@ Nie wykonano publikacji, zmian DNS, testów certyfikatu HTTPS ani dostępności 
 Dodano pomniejszone wersje `MD-logo.jpg`, zachowując cały obraz i jego proporcje na kwadratowym czarnym tle. Sprawdzono odnośniki w HTML oraz poprawność plików: ICO (16, 32, 48 px), PNG (32 i 192 px) i ikona Apple (180 px). Obejrzano PNG 192 px. Oryginalny plik logo pozostaje bez zmian.
 
 Chromium poprawnie odczytał wszystkie cztery ikony z lokalnego serwera HTTP; nie wystąpiły odpowiedzi HTTP 400 ani wyższe. Bezpośredni odczyt domeny produkcyjnej był zablokowany przez politykę dostępu do sieci środowiska.
+
+## Modal newslettera — 19 grudnia 2026
+
+- `python -m unittest discover -s tests -v`: trzy testy poprawne (neutralny opis, dostępne kontrolki, układ i styl).
+- `node --check assets/js/newsletter.js`: poprawna składnia.
+- Lokalny Chromium z zastępczym formularzem w ramce: widoki 1440 × 900, 390 × 844, 320 × 568 i 844 × 390. Modal nie ma przewijania poziomego, nagłówek korzysta z lokalnego fontu Source Serif 4, fokus otwarcia trafia na nagłówek, przycisk „Zamknij” znajduje się pod ramką. Sprawdzono zamykanie przyciskiem i klawiszem Escape oraz ponowne otwieranie ze stopki. Nie było błędów JavaScriptu.
+- Obejrzano widoki 1440 × 900 i 390 × 844. Bez połączenia z produkcyjnym Substackiem: formularz zastąpiono lokalną atrapą, nie sprawdzano rzeczywistej subskrypcji ani wyglądu wnętrza ramki.
