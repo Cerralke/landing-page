@@ -49,12 +49,10 @@
     </footer>
     <dialog id="newsletter-dialog" class="newsletter" aria-labelledby="newsletter-title" aria-describedby="newsletter-description">
       <div class="newsletter__panel">
-        <button type="button" class="newsletter__close" aria-label="Zamknij newsletter" autofocus>×</button>
-        <h2 id="newsletter-title">Nie przegap kolejnej historii</h2>
-        <p id="newsletter-description">Otrzymuj powiadomienia o nowych książkach i opowiadaniach.</p>
-        <p class="newsletter__note">Bezpłatnie. Tylko wtedy, gdy pojawi się coś nowego do przeczytania.</p>
+        <h2 id="newsletter-title" tabindex="-1" autofocus>Nie przegap kolejnej historii</h2>
+        <p id="newsletter-description">Zapisz się do newslettera Marii Dunkel.</p>
         <iframe class="newsletter__form" data-src="https://mariadunkel.substack.com/embed" title="Formularz zapisu do newslettera Marii Dunkel" width="480" height="320" referrerpolicy="no-referrer"></iframe>
-        <p class="newsletter__fallback"><a href="https://mariadunkel.substack.com/subscribe" target="_blank" rel="noopener noreferrer">Otwórz formularz na Substacku</a></p>
+        <button type="button" class="newsletter__close">Zamknij</button>
       </div>
     </dialog>
   </body>

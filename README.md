@@ -85,3 +85,5 @@ Przed zmianami sprawdź aktualną dokumentację usług:
 ## Newsletter
 
 Modal wyświetla się po 5 sekundach, najwyżej raz na 30 dni w danej przeglądarce (localStorage). Link w stopce otwiera go niezależnie od limitu. Bez JavaScriptu link prowadzi bezpośrednio do Substacka. Formularz jest osadzony z mariadunkel.substack.com/embed; jego wygląd i potwierdzanie zapisu zależą od Substacka. Blogger pozostaje niezależny. Nie ma możliwości wiarygodnego rozpoznania zapisu w obcej ramce. Przy zablokowanym localStorage automatyczne otwieranie jest wyłączone.
+
+Opis zaproszenia do zapisu jest neutralny: nie deklaruje tematu ani częstotliwości wysyłania newslettera. Limit 30 dni dotyczy tylko automatycznego pokazywania modalu, a nie treści newslettera.
